@@ -1,0 +1,33 @@
+{
+  "name": "eduai-content-generator",
+  "version": "1.0.0",
+  "description": "AI-Powered Educational Content Generation Platform for Teachers",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "npm run dev -w @eduai/backend",
+    "dev:frontend": "npm run dev -w @eduai/frontend",
+    "build": "npm run build -w @eduai/shared && npm run build -w @eduai/backend && npm run build -w @eduai/frontend",
+    "build:backend": "npm run build -w @eduai/backend",
+    "build:frontend": "npm run build -w @eduai/frontend",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "format": "prettier --write \"packages/**/*.{ts,tsx,js,jsx,json}\"",
+    "db:migrate": "npm run db:migrate -w @eduai/backend",
+    "db:seed": "npm run db:seed -w @eduai/backend",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

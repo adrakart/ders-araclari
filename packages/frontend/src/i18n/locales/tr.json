@@ -1,0 +1,139 @@
+{
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "create": "Oluştur",
+    "back": "Geri",
+    "next": "İleri",
+    "submit": "Gönder",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "all": "Tümü",
+    "none": "Hiçbiri",
+    "yes": "Evet",
+    "no": "Hayır"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "generate": "İçerik Üret",
+    "history": "Geçmiş",
+    "curriculum": "Müfredat",
+    "settings": "Ayarlar",
+    "logout": "Çıkış Yap",
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol"
+  },
+  "auth": {
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol",
+    "email": "E-posta",
+    "password": "Şifre",
+    "confirmPassword": "Şifre Tekrar",
+    "fullName": "Ad Soyad",
+    "forgotPassword": "Şifremi Unuttum",
+    "noAccount": "Hesabınız yok mu?",
+    "hasAccount": "Zaten hesabınız var mı?",
+    "loginSuccess": "Giriş başarılı",
+    "registerSuccess": "Kayıt başarılı",
+    "invalidCredentials": "Geçersiz e-posta veya şifre"
+  },
+  "generate": {
+    "title": "İçerik Üret",
+    "subtitle": "AI destekli eğitim materyalleri oluşturun",
+    "inputType": "Giriş Türü",
+    "inputTypes": {
+      "text": "Metin",
+      "file": "Dosya",
+      "url": "URL",
+      "voice": "Ses Kaydı"
+    },
+    "inputPlaceholder": "Konu, ders içeriği veya açıklama girin...",
+    "selectOutcomes": "Kazanım Seçin",
+    "outputFormat": "Çıktı Formatı",
+    "outputFormats": {
+      "quiz_mcq": "Çoktan Seçmeli Test",
+      "quiz_true_false": "Doğru/Yanlış Testi",
+      "lesson_plan_5e": "5E Ders Planı",
+      "lesson_plan_stem": "STEM Ders Planı",
+      "presentation_basic": "Temel Sunum",
+      "worksheet_classic": "Klasik Çalışma Kağıdı",
+      "rubric_analytic": "Analitik Rubrik"
+    },
+    "parameters": {
+      "language": "Dil",
+      "difficulty": "Zorluk Seviyesi",
+      "numQuestions": "Soru Sayısı",
+      "numSlides": "Slayt Sayısı",
+      "duration": "Süre (dakika)"
+    },
+    "difficulty": {
+      "easy": "Kolay",
+      "medium": "Orta",
+      "hard": "Zor"
+    },
+    "generating": "İçerik üretiliyor...",
+    "generateButton": "İçerik Üret",
+    "downloadPDF": "PDF İndir",
+    "downloadWord": "Word İndir",
+    "regenerate": "Yeniden Üret",
+    "saveToLibrary": "Kütüphaneye Kaydet"
+  },
+  "curriculum": {
+    "title": "Müfredat",
+    "selectSystem": "Müfredat Sistemi Seçin",
+    "selectSubject": "Ders Seçin",
+    "selectGrade": "Sınıf Seçin",
+    "selectUnit": "Ünite Seçin",
+    "searchOutcomes": "Kazanım Ara",
+    "outcomes": "Kazanımlar",
+    "noOutcomes": "Kazanım bulunamadı",
+    "systems": {
+      "MEB": "MEB Müfredatı",
+      "CCSS": "Common Core (ABD)",
+      "IB": "International Baccalaureate"
+    }
+  },
+  "history": {
+    "title": "Üretim Geçmişi",
+    "noHistory": "Henüz içerik üretmediniz",
+    "status": {
+      "pending": "Beklemede",
+      "processing": "İşleniyor",
+      "completed": "Tamamlandı",
+      "failed": "Başarısız"
+    }
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "profile": "Profil",
+    "preferences": "Tercihler",
+    "subscription": "Abonelik",
+    "language": "Dil",
+    "theme": "Tema",
+    "themes": {
+      "light": "Açık",
+      "dark": "Koyu",
+      "system": "Sistem"
+    }
+  },
+  "subscription": {
+    "free": "Ücretsiz",
+    "premium": "Premium",
+    "school": "Okul",
+    "upgrade": "Yükselt",
+    "currentPlan": "Mevcut Plan",
+    "features": "Özellikler",
+    "usage": "Kullanım"
+  },
+  "errors": {
+    "generic": "Bir hata oluştu. Lütfen tekrar deneyin.",
+    "network": "Bağlantı hatası. İnternet bağlantınızı kontrol edin.",
+    "unauthorized": "Oturumunuz sona erdi. Lütfen tekrar giriş yapın.",
+    "rateLimit": "Çok fazla istek gönderdiniz. Lütfen bekleyin."
+  }
+}

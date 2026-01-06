@@ -1,0 +1,139 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "nav": {
+    "home": "Home",
+    "generate": "Generate Content",
+    "history": "History",
+    "curriculum": "Curriculum",
+    "settings": "Settings",
+    "logout": "Log Out",
+    "login": "Log In",
+    "register": "Sign Up"
+  },
+  "auth": {
+    "login": "Log In",
+    "register": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "forgotPassword": "Forgot Password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "invalidCredentials": "Invalid email or password"
+  },
+  "generate": {
+    "title": "Generate Content",
+    "subtitle": "Create AI-powered educational materials",
+    "inputType": "Input Type",
+    "inputTypes": {
+      "text": "Text",
+      "file": "File",
+      "url": "URL",
+      "voice": "Voice Recording"
+    },
+    "inputPlaceholder": "Enter topic, lesson content, or description...",
+    "selectOutcomes": "Select Learning Outcomes",
+    "outputFormat": "Output Format",
+    "outputFormats": {
+      "quiz_mcq": "Multiple Choice Quiz",
+      "quiz_true_false": "True/False Quiz",
+      "lesson_plan_5e": "5E Lesson Plan",
+      "lesson_plan_stem": "STEM Lesson Plan",
+      "presentation_basic": "Basic Presentation",
+      "worksheet_classic": "Classic Worksheet",
+      "rubric_analytic": "Analytic Rubric"
+    },
+    "parameters": {
+      "language": "Language",
+      "difficulty": "Difficulty Level",
+      "numQuestions": "Number of Questions",
+      "numSlides": "Number of Slides",
+      "duration": "Duration (minutes)"
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "generating": "Generating content...",
+    "generateButton": "Generate Content",
+    "downloadPDF": "Download PDF",
+    "downloadWord": "Download Word",
+    "regenerate": "Regenerate",
+    "saveToLibrary": "Save to Library"
+  },
+  "curriculum": {
+    "title": "Curriculum",
+    "selectSystem": "Select Curriculum System",
+    "selectSubject": "Select Subject",
+    "selectGrade": "Select Grade",
+    "selectUnit": "Select Unit",
+    "searchOutcomes": "Search Outcomes",
+    "outcomes": "Learning Outcomes",
+    "noOutcomes": "No outcomes found",
+    "systems": {
+      "MEB": "MEB Curriculum (Turkey)",
+      "CCSS": "Common Core (USA)",
+      "IB": "International Baccalaureate"
+    }
+  },
+  "history": {
+    "title": "Generation History",
+    "noHistory": "No content generated yet",
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "completed": "Completed",
+      "failed": "Failed"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "preferences": "Preferences",
+    "subscription": "Subscription",
+    "language": "Language",
+    "theme": "Theme",
+    "themes": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    }
+  },
+  "subscription": {
+    "free": "Free",
+    "premium": "Premium",
+    "school": "School",
+    "upgrade": "Upgrade",
+    "currentPlan": "Current Plan",
+    "features": "Features",
+    "usage": "Usage"
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "network": "Connection error. Check your internet connection.",
+    "unauthorized": "Session expired. Please log in again.",
+    "rateLimit": "Too many requests. Please wait."
+  }
+}
